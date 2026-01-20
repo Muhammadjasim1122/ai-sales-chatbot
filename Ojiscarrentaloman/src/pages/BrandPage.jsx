@@ -36,9 +36,9 @@ const BrandPage = () => {
               name: car.vehicleName,
               type: car.category?.[0] || "N/A",
               // images: car.photo || [],
-               images: Array.isArray(car.additionalimgs)
-    ? car.additionalimgs.map((imgObj) => imgObj.image) // ✅ extract image URLs
-    : [],
+              images: Array.isArray(car.additionalimgs)
+                ? car.additionalimgs.map((imgObj) => imgObj.image) // ✅ extract image URLs
+                : [],
               logo: car.logo,
               price: parseFloat(car.dailyRent) || 0,
               km: car.dailyKmLimit,
@@ -50,20 +50,6 @@ const BrandPage = () => {
               phone: "+971544492900",
 
 
-               id:car.vehicleID,
-            name: car.vehicle_name,
-            type: car.type,
-images: Array.isArray(car.additionalimgs)
-    ? car.additionalimgs.map((imgObj) => imgObj.image) // ✅ extract image URLs
-    : [],            // logo: car.logo[0],
-            price: parseFloat(car.dailyrent) || 0,
-            km: car.dailyKmLimit,
-            delivery: "Free Delivery in Oman",
-            doors: car.door,
-            seats: car.seat,
-            luggage: car.luggage,
-            whatsapp: "+968 76768188",
-            phone: "+968 76768188",
             }));
 
           setFilteredCars(matchedCars);
@@ -175,7 +161,7 @@ images: Array.isArray(car.additionalimgs)
                   Oman
                 </h4>
                 <p>
-                 Why settle for ordinary when you can experience
+                  Why settle for ordinary when you can experience
                   the extraordinary? At Ojis Car Rental Oman, we don’t just rent
                   cars—we create unforgettable driving experiences. Choose from
                   our diverse fleet of premium vehicles, including Jetour T2,

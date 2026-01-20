@@ -48,29 +48,11 @@ const adaptToolsForGemini = (tools) => {
 
 exports.getCompletion = async (messages, tools = []) => {
     if (geminiClient && model.includes('gemini')) {
-        // v0.1.3 logic: The chat API was simpler. 
-        // Note: systemInstruction is NOT supported in v0.1.3. We must prepend it to history/messages.
-
-        let geminiHistory = [];
         const { systemInstruction, history } = adaptMessagesForGemini(messages);
 
-        if (systemInstruction) {
-            // Prepend system instruction as a user/model pairing or just initial context if possible.
-            // For simplicity in v0.1, we often just added it as the first part of the prompt or a 'user' message.
-            geminiHistory.push({
-                role: 'user',
-                parts: [{ text: `System Instruction: ${systemInstruction}` }]
-            });
-            geminiHistory.push({
-                role: 'model',
-                parts: [{ text: "Understood." }]
-            });
-        }
-
-        geminiHistory = geminiHistory.concat(history.slice(0, -1));
-
         const chat = geminiModel.startChat({
-            history: geminiHistory,
+            history: history.slice(0, -1), // All except last
+            systemInstruction: systemInstruction ? { role: 'system', parts: [{ text: systemInstruction }] } : undefined,
         });
 
         const lastMessage = messages[messages.length - 1].content;
