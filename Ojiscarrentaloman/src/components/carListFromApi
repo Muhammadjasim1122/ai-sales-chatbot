@@ -1,0 +1,85 @@
+// import car from "../assets/ferrari1.jpg"
+// import car2 from "../assets/ferrari2.jpg"
+// import car3 from "../assets/sport.png"
+
+// const cars = [
+//   {
+//     id:1,
+//     logo:"/images/ferrari1.jpg",
+//     name: "a",
+//     price: 3199,
+//     km: "250",
+//     delivery: "Free delivery in Dubai
+
+",
+//     doors: 2,
+//     seats: 2,
+//     luggage: 1,
+//     type: "SPORT",
+//     whatsapp: "971501234567",
+//     phone: "+971501234567",
+//     images: [
+//    car, car2, car3
+//     ],
+//   },
+//    {
+//     id:2,
+//     name: "b",
+//     price: 3199,
+//     km: "250",
+//     delivery: "Free delivery in Dubai
+
+",
+//     doors: 2,
+//     seats: 2,
+//     luggage: 1,
+//     type: "SPORT",
+//     whatsapp: "971501234567",
+//     phone: "+971501234567",
+//     images: [
+//       "/images/ferrari1.jpg",
+//       "/images/ferrari2.jpg",
+//     ],
+//   },
+//    {
+//     id:3,
+//     name: "c",
+//     price: 31,
+//     km: "25",
+//     delivery: "Free delivery in Dubai
+
+",
+//     doors: 2,
+//     seats: 2,
+//     luggage: 1,
+//     type: "SPORT",
+//     whatsapp: "971501234567",
+//     phone: "+971501234567",
+//     images: [
+//       "/images/ferrari1.jpg",
+//       "/images/ferrari2.jpg",
+//     ],
+//   },
+//    {
+//     id:4,
+//     name: "d",
+//     price: 3199,
+//     km: "250",
+//     delivery: "Free delivery in Dubai
+
+",
+//     doors: 2,
+//     seats: 2,
+//     luggage: 1,
+//     type: "SPORT",
+//     whatsapp: "971501234567",
+//     phone: "+971501234567",
+//     images: [
+//       "/images/ferrari1.jpg",
+//       "/images/ferrari2.jpg",
+//     ],
+//   },
+//   // more cars...
+// ];
+
+// export default cars;

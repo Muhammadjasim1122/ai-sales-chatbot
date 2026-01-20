@@ -1,0 +1,50 @@
+.car-image1 {
+  width: 80px;
+  transition: transform 0.3s ease;
+}
+
+.car-item:hover .car-image1 {
+  transform: translateX(-10px);
+}
+.carousel-container {
+  position: relative;
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  font-size: 30px;
+  color: #f1c40f;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.carousel-arrow:hover {
+  color: #ffdd00;
+}
+
+.left-arrow {
+  left: -20px;
+}
+
+.right-arrow {
+  right: -20px;
+}
+
+.carousel-text-wrapper {
+  padding: 0 30px; 
+}
+
+@media (max-width: 991.98px) {
+    .car-image1 {
+        width: 120px;
+    }
+}
+@media (min-width: 576px) {
+  .carousel-text-wrapper {
+    padding: 0 60px; 
+  }
+}

@@ -1,0 +1,65 @@
+
+.blog-page {
+  overflow-x: hidden;
+}
+
+.banner-container {
+  height: 400px;
+}
+
+.banner-image {
+  object-fit: cover;
+  height: 100%;
+}
+
+.banner-overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.banner-title {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.banner-edit {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.content-section {
+  padding: 10px;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.content-section.dragging {
+  opacity: 0.5;
+  background: #f0f0f0;
+}
+
+.section-controls {
+  position: absolute;
+  top: -30px;
+  right: 0;
+}
+
+.ql-container {
+  min-height: 200px;
+  border-radius: 4px;
+}
+
+.ql-toolbar {
+  border-radius: 4px 4px 0 0;
+}
+
+.add-content-controls {
+  border: 1px solid #ced4da;
+}
+
+.mybgcolor {
+  background-color: #007bff !important;
+  color: white !important;
+}
+
+.mybgcolor:hover {
+  background-color: #0056b3 !important;
+}

@@ -1,0 +1,118 @@
+.car-card1 {
+  border: 2px solid black;
+  border-radius: 12px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: black;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  max-width: 100%;
+}
+
+.car-carousel img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.car-info {
+  margin-top: 12px;
+}
+
+.car-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.car-features > div {
+  margin-bottom: 4px;
+}
+
+.specs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.spec-badge {
+  background: #f8f9fa;
+  border: 1px solid #ced4da;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  font-size: 0.85rem;
+}
+
+.type-badge {
+  background: #ffc107;
+  color: #212529;
+  padding: 4px 8px;
+  font-weight: 500;
+}
+
+.price-tag {
+  text-align: right;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.action-buttons .btn {
+  flex: 1;
+  padding: 0.5rem 0;
+}
+
+.badge-button1,
+.badge-button2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  color: #fff;
+  width: 100%;
+}
+
+
+.badge-button1 {
+  background-color: #1c9b4a; 
+}
+
+
+.badge-button2 {
+  background-color: #007BFF; 
+}
+
+
+.badge-button1:hover,
+.badge-button2:hover {
+  background-color: #ffc107 !important; 
+  color: #000 !important; 
+}
+
+.car-name:hover{
+   color:#ffc107 ;
+}
+
+.car-card.hoveroncard:hover {
+  border: 2px solid #ffc107 !important;
+}
+

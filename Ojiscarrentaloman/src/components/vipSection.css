@@ -1,0 +1,35 @@
+.vip-box {
+  background-color: #222;
+  border-left: 6px solid #BF282A;
+  border-radius: 8px;
+}
+
+.vip-list li,
+.golden-list li {
+  margin-bottom: 10px;
+  list-style-type: none;
+  position: relative;
+  padding-left: 1px; 
+}
+
+.vip-list li::before,
+.golden-list li::before {
+  content: '⚡';
+  position: absolute;
+  left: -30px; 
+  color: gold;
+}
+
+@media (min-width: 982px) {
+  .blueCar {
+
+    max-width: 300px
+  }
+}
+@media (max-width: 981px) {
+  .blueCar {
+
+    max-width: 260px
+  }
+}
+

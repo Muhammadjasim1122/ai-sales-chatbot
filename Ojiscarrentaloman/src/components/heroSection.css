@@ -1,0 +1,52 @@
+.hero-section {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(187, 187, 187, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.breadcrumb-container {
+    font-size: 20px;
+    font-weight: 500;
+    background-color: #BF282A;
+    padding: 2px;
+    border-radius: 10px;
+}
+
+.breadcrumb-link {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+  background-color: black;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+
+.breadcrumb-separator,
+.breadcrumb-current {
+  color: #0a0a0a;
+  font-weight: 400;
+  font-size: 16px;
+  padding: 2px;
+}

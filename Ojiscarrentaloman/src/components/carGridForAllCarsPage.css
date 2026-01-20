@@ -1,0 +1,164 @@
+.custom-col {
+  width: 100%;
+}
+.custom-box {
+  background-color: white;
+  max-width: 900px;
+  position: relative;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* Common for all corners */
+.corner {
+  position: absolute;
+  background-color:  #BF282A; /* #BF282A color */
+}
+
+/* Top-left horizontal line */
+.top-left-horizontal {
+  top: 0;
+  left: 0;
+  width: 50px;
+  height: 3px;
+}
+
+/* Top-left vertical line */
+.top-left-vertical {
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 50px;
+}
+
+/* Bottom-right horizontal line */
+.bottom-right-horizontal {
+  bottom: 0;
+  right: 0;
+  width: 50px;
+  height: 3px;
+}
+
+/* Bottom-right vertical line */
+.bottom-right-vertical {
+  bottom: 0;
+  right: 0;
+  width: 3px;
+  height: 50px;
+}
+.white-section {
+  background-color: #ffffff;
+}
+
+.car-image-box {
+  /* background-color: #ffd900; */
+  /* background: linear-gradient(45deg, #BF282A, #FFA500); */
+/* background: linear-gradient(45deg, #d4af37, #b8860b); */
+/* background: linear-gradient(90deg, #f7e9a0, #e6c200, #c99800, #e6c200, #f7e9a0); */
+/* background: linear-gradient(135deg, #fff7d1, #BF282A, #f0c300); */
+
+/* background: linear-gradient(45deg, #b76e79, #d4af37); */
+
+
+  padding: 30px;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.car-image {
+  max-width: 100%;
+  max-height: 280px;
+  width: auto;
+}
+
+
+/* Default layout: text first, image second */
+.custom-row {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Force image below text below 991px */
+.custom-text-col,
+.custom-image-col {
+  width: 100%;
+}
+
+/* From 991px and up: row layout (text left, image right) */
+@media (min-width: 991px) {
+  .custom-row {
+    flex-direction: row;
+  }
+
+  .custom-text-col {
+    width: 100%; /* 7 of 12 cols */
+  }
+
+  .custom-image-col {
+    width: 0%; /* 5 of 12 cols */
+  }
+}
+.why-us-wrapper {
+  position: relative;
+}
+
+.stacked-colors > div {
+  height: 200px;
+}
+
+.bg-#BF282A {
+  background-color: #fcd200;
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+
+.bg-black {
+  background-color: #000000;
+}
+
+.car2-overlap-container {
+  position: absolute;
+  top: 0;
+  right: 5%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.#BF282A-box {
+  background-color: #fcd200;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.car2-image {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (min-width: 768px) and (max-width: 979px) {
+  .custom-col {
+    width: 50%;
+  }
+}
+
+@media (min-width: 980px) and (max-width: 1399px) {
+  .custom-col {
+    width: 33.33%;
+  }
+}
+
+
+@media (min-width: 1400px) {
+  .custom-col {
+    width: 33.33%;
+  }
+}

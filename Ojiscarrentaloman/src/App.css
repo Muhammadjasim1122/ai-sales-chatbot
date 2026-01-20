@@ -1,0 +1,123 @@
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100vw !important;
+}
+
+
+@keyframes customTada {
+  0% { transform: scale(1); }
+  10%, 20% { transform: scale(0.9) rotate(-3deg); }
+  30%, 50%, 70%, 90% { transform: scale(1.1) rotate(3deg); }
+  40%, 60%, 80% { transform: scale(1.1) rotate(-3deg); }
+  100% { transform: scale(1); }
+}
+
+.tada-delay {
+  animation: customTada 1s ease-in-out 3s infinite;
+}
+
+.car-card {
+  border: 2px solid black;
+  background-color: #fff;
+  min-width: 100%;
+}
+.d-flex-carousel-wrapper {
+  overflow: hidden;
+}
+.hover-grow {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.hover-grow:hover,
+.hover-grow:active {
+  transform: scale(1.2);
+}
+.hero-img {
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+}
+
+.car-detail-button1,
+.car-detail-button2,
+.car-detail-button3 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  color: #fff;
+  
+}
+
+
+.car-detail-button1{
+  background-color: #1c9b4a; 
+}
+
+
+.car-detail-button2 {
+  background-color: #1359BA; 
+}
+
+
+.car-detail-button3 {
+  background-color: #007BFF; 
+}
+
+.car-detail-button1:hover,
+.car-detail-button2:hover {
+  background-color: #ffc107 !important; 
+  color: #000 !important; 
+}
+
+@media (max-width: 1200px) {
+  .hero-img {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 980px) {
+  .hero-img {
+    height: 40vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-img {
+    height: 35vh;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-img {
+    height: 30vh;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-img {
+    height: 18vh;
+  }
+}
+
+@media (min-width: 1400px) {
+  .hero-img {
+    height: 75vh;
+  }
+}
+
+@media (min-width: 1370px) {
+  .custom-col {
+    flex: 0 0 auto;
+    width: 25%; 
+  }
+}
+
+
